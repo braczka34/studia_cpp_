@@ -1,8 +1,9 @@
 /*
- * Dla const int* wsk mozna zmienic sam wskaznik, ale nie wartosc, na ktora wskazuje;
- * dla int* const wsk nie mozna zmienic wskaznika, ale mozna zmienic wskazywana wartosc.
- * Adres int x mozna przekazac jako const int*, bo funkcja otrzymuje tylko prawo odczytu.
+ * Dla const int* wsk można zmienić sam wskaźnik, ale nie wartość, na którą wskazuje,
+ * dla int* const wsk nie można zmienić wskaźnika, ale można zmienić wskazywaną wartość 
+ * Adres int x można przekazać jako const int*, bo funkcja otrzymuje tylko prawo odczytu.
  */
+
 
 #include <iostream>
 
